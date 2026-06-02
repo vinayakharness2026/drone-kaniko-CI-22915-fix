@@ -1,4 +1,4 @@
-FROM harnesscommunity/kaniko-executor:1.25.0-linux-arm64
+FROM ghcr.io/kaniko-build/dist/chainguard-dev-kaniko/executor:v1.25.15-linux-arm64
 
 ENV HOME /root
 ENV USER root
